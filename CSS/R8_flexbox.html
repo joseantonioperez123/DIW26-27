@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX</title>
+    <style>
+        #coleccion {
+            height: auto;
+            display: flex;
+        }
+        .tarjeta {
+            border-color: aqua;
+            height: 400px;
+            flex-basis: 300px;
+            display: flex;
+            flex-direction: column;
+        }
+        .tarjeta button {
+            margin-top: auto;
+        }
+
+        #galeria {
+            background-color: aquamarine;
+            display: flex;
+            gap: 10px;
+        }
+        .imagen {
+            flex-basis: 100px;
+            /*flex-grow: 0;*/
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <h3>COLECCIONES</h3>
+    <div id="coleccion">
+        <div class="tarjeta">
+            <img src="" alt="">
+            <h3>Titulo</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ipsa.
+            </p>
+            <button>Botón</button>
+        </div>
+        <div class="tarjeta">
+            <img src="" alt="">
+            <h3>Titulo</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, ipsa.
+            </p>
+            <button>Botón</button>
+        </div>
+    </div>
+    Detrás
+    <h2>GALERÍA DE IMÁGENES</h2>
+    <div id="galeria">
+        <div class="imagen">
+            <img src="imagenes/cara_rana.png" alt="">
+        </div>
+        <div class="imagen">
+            <img src="imagenes/cara_rana.png" alt="">
+        </div>
+        <div class="imagen">
+            <img src="" alt="">
+        </div>
+        <div class="imagen">
+            <img src="" alt="">
+        </div>
+        <div class="imagen">
+            <img src="" alt="">
+        </div>
+        <div class="imagen">
+            <img src="" alt="">
+        </div>
+    </div>
+</body>
+</html>
